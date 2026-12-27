@@ -20,7 +20,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:700;line-heigh
 .workbench{display:grid;grid-template-columns:minmax(322px,370px) minmax(0,1fr);gap:24px;align-items:start}
 .entry,.view{background:var(--card);border:1px solid var(--edge);border-radius:16px;min-width:0;box-shadow:0 5px 18px #191f1604}.entry{padding:27px 28px 22px}.link,.compact{font-size:14px;color:var(--accent);font-weight:500;min-height:32px}.row{margin:19px 0 8px;font-weight:550;font-size:14px}.switch{gap:3px;padding:3px;border-radius:9px;background:var(--muted)}.switch button{flex:1;min-width:60px;min-height:33px;font-size:14px;border-radius:7px;color:var(--soft)}.switch button[aria-pressed=true]{color:var(--card);background:var(--ink);font-weight:550}.sex button{min-height:36px}.check{gap:7px;cursor:pointer}
 .inputs{gap:9px}.inputs label,select:not(.compact){display:flex;align-items:center;border:1px solid #c9d0c9;border-radius:9px;min-width:0;height:46px;padding:0 12px;flex:1;font-size:14px;font-weight:400;color:var(--soft)}.inputs label{gap:2px}.date label:first-child{flex:1.38}.inputs input,select:not(.compact){width:100%;color:var(--ink);padding-block:1px;font-size:16px;line-height:1.25}.inputs input::placeholder{font-size:14px;color:#848f89}.inputs label:focus-within{outline:2px solid var(--ink);outline-offset:-1px}#branch{margin-top:1px}select.compact{color:var(--ink);background:var(--muted);padding:4px 8px;border-radius:7px}
-details{border-top:1px solid var(--edge);margin-top:22px;padding-top:14px}summary{cursor:pointer;list-style:none;font-size:14px;font-weight:550}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;font:20px/1 sans-serif;color:var(--soft)}details[open]>summary:after{content:"−"}.hint,.status,footer,.sub,.small{font-size:13px;color:var(--soft);line-height:1.7}.hint{margin-top:11px}.submit{gap:12px;margin:22px 0 15px}.submit button{border-radius:10px;height:49px;font-size:16px}#submit{flex:1;background:var(--accent);color:#fff;font-weight:600;letter-spacing:.06em}#submit span{margin-left:10px;font-size:18px}#submit:hover{filter:brightness(.93)}#submit:disabled{opacity:.7;cursor:wait}#reset{padding:0 19px;border:1px solid var(--edge)}#reset:hover{background:var(--muted)}.status{justify-content:center;gap:7px;min-height:24px;font-size:12px}#dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}#dot[data-s=ok]{background:#3d815b}#dot[data-s=fail]{background:var(--accent)}#error,.warn{font-size:14px;margin-top:14px;padding:11px 14px;color:#8a3928;background:#fbefe9;border-radius:8px}.warn{color:#785222;background:#fbf5e8;font-size:13px}
+details{border-top:1px solid var(--edge);margin-top:22px;padding-top:14px}summary{cursor:pointer;list-style:none;font-size:14px;font-weight:550}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;font:20px/1 sans-serif;color:var(--soft)}details[open]>summary:after{content:"−"}.hint,.status,footer,.sub,.small{font-size:13px;color:var(--soft);line-height:1.7}.hint{margin-top:11px}.submit{gap:12px;margin:22px 0 15px}.submit button{border-radius:10px;height:49px;font-size:16px}#runChart{flex:1;background:var(--accent);color:#fff;font-weight:600;letter-spacing:.06em}#runChart span{margin-left:10px;font-size:18px}#runChart:hover{filter:brightness(.93)}#runChart:disabled{opacity:.7;cursor:wait}#clearInputs{padding:0 19px;border:1px solid var(--edge)}#clearInputs:hover{background:var(--muted)}.status{justify-content:center;gap:7px;min-height:24px;font-size:12px}#dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}#dot[data-s=ok]{background:#3d815b}#dot[data-s=fail]{background:var(--accent)}#error,.warn{font-size:14px;margin-top:14px;padding:11px 14px;color:#8a3928;background:#fbefe9;border-radius:8px}.warn{color:#785222;background:#fbf5e8;font-size:13px}
 .view{padding:30px 32px;align-self:stretch;position:relative;display:flex;flex-direction:column;justify-content:center;outline:0;scroll-margin-top:14px}.view:has(#filled:not([hidden])){justify-content:flex-start}
 #empty{text-align:center;display:grid;justify-items:center;align-content:center;gap:23px;padding:14px 0 25px}#empty h2{letter-spacing:.13em;font-size:26px}#empty p{margin:10px auto 0;color:var(--soft);font-size:14px;max-width:28em}.art{width:min(83%,368px);aspect-ratio:1;color:var(--ink)}#dial{width:100%;height:100%;display:block}
 #filled{min-width:0;width:100%;margin-bottom:auto}.outputHead{flex-wrap:wrap;gap:4px;margin-bottom:9px}.outputHead button+button{margin-left:15px}.sub{overflow-wrap:anywhere;margin:4px 0 14px}
@@ -70,7 +70,7 @@ footer{padding:24px 1px 34px}footer .line>span{gap:6px}footer details{margin-top
 </details>
 <p id="ruleHint" class="multi hint"></p>
 <div id="error" role="alert" hidden></div>
-<div class="submit"><button id="submit" type="submit">开始排盘 <span>→</span></button><button type="button" id="reset">清空</button></div>
+<div class="submit"><button id="runChart" type="submit">开始排盘 <span>→</span></button><button type="button" id="clearInputs">清空</button></div>
 </form>
 <div class="status"><span id="dot"></span><span role="status" id="state">准备本地计算环境</span><button class="link" id="retry" hidden>重新加载</button></div>
 <noscript>请使用已启用 JavaScript 和 WebAssembly 的浏览器。</noscript>
@@ -199,8 +199,8 @@ function boot(index=0){
 }
 $('retry').onclick=()=>boot();
 function busy(on){
-  $('submit').disabled=on;
-  $('submit').innerHTML=on?(ready?'计算中…':'加载后自动排盘…'):'开始排盘 <span>→</span>';
+  $('runChart').disabled=on;
+  $('runChart').innerHTML=on?(ready?'计算中…':'加载后自动排盘…'):'开始排盘 <span>→</span>';
 }
 function execute(){
   busy(true);indicator('正在本机计算…');
@@ -266,7 +266,7 @@ function reset(){
   $('zi').value=mode==='ziwei'?'next_day':'same_day';
   clearResult();checkUI();
 }
-$('reset').onclick=()=>{reset();$('year').focus()};
+$('clearInputs').onclick=()=>{reset();$('year').focus()};
 function fillTime(y,m,d,h,min){
   for(const [id,n] of Object.entries({year:y,month:m,day:d,hour:h,minute:min}))$(id).value=pad(n);
   clearResult();checkUI();

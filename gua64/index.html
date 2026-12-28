@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fcf7ed">
+<meta name="description" content="学认六十四卦。四对连连看、遮字翻卡、看卦猜名和错题重练，手机电脑随时学。">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" as="image" href="./shanshui.jpg">
+<title>识卦 · 六十四卦速记</title>
+<script defer src="./gua.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<div id="painting" aria-hidden="true"></div>
+<header class="mast"><div class="bar">
+<a class="brand" href="#match" aria-label="识卦首页"><img aria-hidden="true" src="./icon.svg" width="35" height="35" alt="">识卦</a>
+<nav aria-label="练习方式" id="nav"></nav>
+<div class="personal"><button class="bare" data-do="progress" id="progress"></button><span class="split"></span><button class="bare" id="help" aria-label="练习说明" title="练习说明" data-do="help"></button></div>
+</div></header>
+<main id="main"></main>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div role="status" id="toast" hidden></div>
+<noscript>请开启浏览器的 JavaScript 功能来练习六十四卦。</noscript>
+</body>
+</html>
